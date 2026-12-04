@@ -10,6 +10,7 @@
 //      (esse arquivo já está no .gitignore — NUNCA comitar)
 //   3. Ajuste ADMIN abaixo se quiser outro nome/e-mail/senha
 //   4. Rode: node scripts/create-admin.mjs
+// 
 
 import { readFileSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";

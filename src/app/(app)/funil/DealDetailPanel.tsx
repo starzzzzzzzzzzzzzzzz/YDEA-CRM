@@ -1224,7 +1224,7 @@ function TimelineTab({
   const [filtro, setFiltro] = useState<(typeof TIMELINE_FILTROS)[number]["id"]>("todas");
 
   const entradas: TimelineEntry[] = useMemo(() => {
-    // Negócios novos guardam a hora exata no histórico de etapas; os antigos só têm a data.
+    // Negócios novos guardam a hora exata no histórico de etapas; 
     const criado: TimelineEntry = {
       kind: "criado",
       ts: deal.historicoEtapas?.[0]?.em ?? `${deal.createdAt}T00:00:00`,
